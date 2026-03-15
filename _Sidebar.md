@@ -12,3 +12,8 @@
   - [[이우진_1주차 과제]]
   - [[이우진_2주차 과제]]
   - [[이우진_3주차 과제]]
+
+## 정리 내용
+- [[GitHub_Feature_Research]]
+- [[SwRW_Software Requirement Specification]]
+- [[SwDD_Software Detailed Design]]
