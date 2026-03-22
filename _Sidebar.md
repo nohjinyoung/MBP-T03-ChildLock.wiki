@@ -16,4 +16,5 @@
 ## 정리 내용
 - [[GitHub_Feature_Research]]
 - [[SwRW_Software Requirement Specification]]
+- [[SwRS_Software Requirement Specification]]
 - [[SwDD_Software Detailed Design]]
